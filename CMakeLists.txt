@@ -56,7 +56,10 @@ add_library(avernal::scene ALIAS avernal-scene)
 
 target_sources(
     avernal-scene
-    PRIVATE src/scene.cpp
+    PRIVATE
+        src/scene.cpp
+        src/avscene.cpp
+        src/avprefab.cpp
     PUBLIC
         FILE_SET HEADERS
         BASE_DIRS include
@@ -66,6 +69,11 @@ target_sources(
             include/avernal/scene/transform.hpp
             include/avernal/scene/camera.hpp
             include/avernal/scene/mesh_renderer.hpp
+            include/avernal/scene/spin.hpp
+            include/avernal/scene/bob.hpp
+            include/avernal/scene/prefab_instance.hpp
+            include/avernal/scene/avscene.hpp
+            include/avernal/scene/avprefab.hpp
 )
 
 target_link_libraries(avernal-scene PUBLIC avernal::ecs)

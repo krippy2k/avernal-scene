@@ -15,7 +15,7 @@ set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
 
 FetchContent_MakeAvailable(googletest)
 
-add_executable(avernal-scene-tests scene_test.cpp)
+add_executable(avernal-scene-tests scene_test.cpp avscene_test.cpp avprefab_test.cpp)
 target_link_libraries(avernal-scene-tests PRIVATE avernal::scene GTest::gtest_main)
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
